@@ -109,7 +109,7 @@
 </div>
 
 ## Part 4. Сетевой экран
-
+- [Ссылка](https://selectel.ru/blog/setup-iptables-linux/) и еще [одна](https://habr.com/ru/articles/747616/) на полезные материалы использованные при изучении темы сетевых экранов.
 - Для начала по заданию на каждой машине создаем файлы `/etc/firewall.sh`, там мы запишем скрипт необходимых правил исходя из следующих заданий. В самом файле мы выполняем сброс всех правил фильтра командами `iptables -F` и `iptables -X` для каждой таблицы (ну просто на всякий случай). Первая команда очищает правила, а вторая удаляет пользовательские цепочки. Для понимания дадим пояснения по каждой таблице:
   1. filter - Фильтрация пакетов, разрешение или блокировка.
   2. nat - Изменение адресов и портов (SNAT, DNAT, перенаправления).
@@ -162,4 +162,21 @@
 <div style="display: flex; gap: 10px;">
   <img src="images/part5-4.png" width="45%">
   <img src="images/part5-5.png" width="45%">
+</div>
+
+- Теперь по заданию применяем изменения конфигурации машин и перезапускаем сервис сети командой `sudo netplan apply`, выводим список ip-адресов по протоколу IPv4 командой `ip -4 a`, вывод команд отображен на скриншотах ниже:
+<div style="display: flex; gap: 10px;">
+  <img src="images/part5-6.png" width="30%">
+  <img src="images/part5-7.png" width="30%">
+  <img src="images/part5-8.png" width="30%">
+</div>
+<div style="display: flex; gap: 10px;">
+  <img src="images/part5-9.png" width="45%">
+  <img src="images/part5-10.png" width="45%">
+</div>
+
+- Теперь по заданию пропингуем ws22 c ws21 и r1 с ws11, как на скриншоте ниже:
+<div style="display: flex; gap: 10px;">
+  <img src="images/part5-11.png" width="45%">
+  <img src="images/part5-12.png" width="45%">
 </div>
