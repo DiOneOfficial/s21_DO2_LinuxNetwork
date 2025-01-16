@@ -155,7 +155,11 @@
 
 - Part 5.1 Настройка адресов машин. Внутри каждой машины настраиваем файл конфигурации `etc/netplan/00-installer-config.yaml`
 <div style="display: flex; gap: 10px;">
-  <img src="images/part4-1.png" width="45%">
-  <img src="images/part4-2.png" width="45%">
-  <img src="images/part4-2.png" width="45%">
+  <img src="images/part5-1.png" width="30%">
+  <img src="images/part5-2.png" width="30%">
+  <img src="images/part5-3.png" width="30%">
+</div>
+<div style="display: flex; gap: 10px;">
+  <img src="images/part5-4.png" width="45%">
+  <img src="images/part5-5.png" width="45%">
 </div>
