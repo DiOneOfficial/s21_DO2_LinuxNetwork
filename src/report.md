@@ -146,38 +146,16 @@
   5. сканирование портов, ОС и хостов
 <img src="images/part4-5.png" width="90%">
 
-## Part 5. 
+## Part 5.
 
-## Part 2. ЗАГЛУШКА 
-- **ЗАГЛУШКА** — ЗАГЛУШКА.
-- ***ЗАГЛУШКА***
-  - <details>
-      <summary>сортировка по PID</summary>
-      <img src="images/part9-1.png" width="50%">
-    </details>
-  - <details>
-      <summary>сортировка по PERCENT_CPU</summary>
-      <img src="images/part9-2.png" width="50%">
-    </details>
-  - <details>
-      <summary>сортировка по PERCENT_MEM</summary>
-      <img src="images/part9-3.png" width="50%">
-    </details>
-  - <details>
-      <summary>сортировка по TIME</summary>
-      <img src="images/part9-4.png" width="50%">
-    </details>
-  - <details>
-      <summary>фильтр для процесса sshd</summary>
-      <img src="images/part9-5.png" width="50%">
-    </details>
-  - <details>
-      <summary>фильтр процесса syslog, по поиску</summary>
-      <img src="images/part9-6.png" width="50%">
-    </details>
-  - <details>
-      <summary>расширенный вывод с hostname, clock, uptime</summary>
-      <img src="images/part9-7.png" width="50%">
-    </details>
+- По заданию необходимо поднять 5 виртуальных машин. 3 настроить как хосты, 2 - как маршрутизаторы.
+- Устанавливаем 1 виртуальную машину, с помощью команды `sudo apt full-upgrade` полностью обновляем пакеты и скачиваем недостающие. С помощью команды `apt list --upgradable` проверяем все ли пакеты установлены. Устанавливаем все утилиты, которые могут нам пригодится, полный список утилит перечислен в главе 3. После полной подготовки 1 машины склонируем ее.
+- Выключаем машину командой `poweroff`, в Virtual Box ПКМ по клонируемой виртуальной машине, задаем новое имя, выбираем "полное клонирование", выбираем "сгенерировать новые MAC-адреса..." для избежания конфликтов в сети.
+- После создания 5 копий меняем имена машин с помощью команды `sudo hostnamectl sethostname [name]`.
 
-## КОНЕЦ
+- Part 5.1 Настройка адресов машин. Внутри каждой машины настраиваем файл конфигурации `etc/netplan/00-installer-config.yaml`
+<div style="display: flex; gap: 10px;">
+  <img src="images/part4-1.png" width="45%">
+  <img src="images/part4-2.png" width="45%">
+  <img src="images/part4-2.png" width="45%">
+</div>
